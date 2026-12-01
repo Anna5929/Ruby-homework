@@ -24,6 +24,7 @@
 | 3 | Двовимірні масиви та розробка консольної гри | ✅ Виконано | [lab03](./lab03) |
 | 4 | Розробка гри «Морський бій» | ✅ Виконано | [lab04](./lab04) |
 | 5 | Консольний застосунок для обліку витрат ExpenseTracker | ✅ Виконано | [lab05](./lab05) |
+| 6 | Консольний застосунок для аналізу успішності студентів | ✅ Виконано | [lab06](./lab06) |
 | --- | Реалізація патерна «Легковаговик» (Flyweight) на прикладі системи кінотеатру | ✅ Виконано | [FlyweightCinema](./FlyweightCinema) |
 | --- | КР: Практична задача | ✅ Виконано | [Practical_Test](./Practical_Test) |
 
@@ -76,6 +77,18 @@ Ruby-homework/
 │       ├── valid_import.json
 │       ├── invalid_import.json
 │       └── test_import.json
+├── lab06/
+│   ├── README.md
+│   ├── bin/
+│   │   └── main.rb
+│   ├── lib/
+│   │   ├── grade.rb
+│   │   ├── grade_storage.rb
+│   │   ├── grade_analyzer.rb
+│   │   └── student_performance_app.rb
+│   ├── data/
+│   │   └── students.csv
+│   └── report.txt
 ├── FlyweightCinema/
 │   ├── README.md
 │   ├── seat_type.rb
@@ -122,4 +135,4 @@ ruby назва_файлу.rb
 
 ---
 
-**Останнє оновлення:** 19.11.2026
+**Останнє оновлення:** 01.12.2026
